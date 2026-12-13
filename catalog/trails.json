@@ -1,0 +1,146 @@
+[
+  {
+    "id": "lac-des-fees",
+    "name": "Lac des Fées",
+    "difficulty": "EASY",
+    "season": "SUMMER",
+    "hikingAllowed": true,
+    "meetingPoint": "Stationnement du lac des Fées",
+    "meetingCoordinates": {
+      "latitude": 45.4419177,
+      "longitude": -75.7534223
+    }
+  },
+  {
+    "id": "pioneers",
+    "name": "Pionniers",
+    "difficulty": "EASY",
+    "season": "ALL_YEAR",
+    "hikingAllowed": true,
+    "meetingPoint": "P3",
+    "meetingCoordinates": {
+      "latitude": 45.4405657,
+      "longitude": -75.7615835
+    }
+  },
+  {
+    "id": "sugarbush",
+    "name": "Sugarbush",
+    "difficulty": "EASY",
+    "season": "ALL_YEAR",
+    "hikingAllowed": true,
+    "meetingPoint": "Centre des visiteurs",
+    "meetingCoordinates": {
+      "latitude": 45.5058234,
+      "longitude": -75.812014
+    }
+  },
+  {
+    "id": "champlain",
+    "name": "Champlain",
+    "difficulty": "DIFFICULT",
+    "season": "SUMMER",
+    "hikingAllowed": true,
+    "meetingPoint": "Stationnement du belvédère Champlain",
+    "meetingCoordinates": {
+      "latitude": 45.50841,
+      "longitude": -75.91252
+    }
+  },
+  {
+    "id": "pink-lake",
+    "name": "Lac Pink",
+    "difficulty": "DIFFICULT",
+    "season": "SUMMER",
+    "hikingAllowed": true,
+    "meetingPoint": "Stationnement du lac Pink",
+    "meetingCoordinates": {
+      "latitude": 45.468749,
+      "longitude": -75.811948
+    }
+  },
+  {
+    "id": "lauriault",
+    "name": "Lauriault et chute",
+    "difficulty": "DIFFICULT",
+    "season": "ALL_YEAR",
+    "hikingAllowed": true,
+    "meetingPoint": "P6",
+    "meetingCoordinates": {
+      "latitude": 45.4843267,
+      "longitude": -75.845979
+    }
+  },
+  {
+    "id": "king-mountain",
+    "name": "Mont King",
+    "difficulty": "VERY_DIFFICULT",
+    "season": "SUMMER",
+    "hikingAllowed": true,
+    "meetingPoint": "Stationnement du mont King",
+    "meetingCoordinates": {
+      "latitude": 45.49208,
+      "longitude": -75.8618
+    }
+  },
+  {
+    "id": "luskville",
+    "name": "Chutes de Luskville",
+    "difficulty": "VERY_DIFFICULT",
+    "season": "SUMMER",
+    "hikingAllowed": true,
+    "meetingPoint": "Stationnement des chutes de Luskville",
+    "meetingCoordinates": {
+      "latitude": 45.5327739,
+      "longitude": -75.9938194
+    }
+  },
+  {
+    "id": "skyline",
+    "name": "Skyline (30, 1, 6)",
+    "difficulty": "VERY_DIFFICULT",
+    "season": "SUMMER",
+    "hikingAllowed": true,
+    "meetingPoint": "P7",
+    "meetingCoordinates": {
+      "latitude": 45.4908035,
+      "longitude": -75.841782
+    }
+  },
+  {
+    "id": "wolf",
+    "name": "Loup (62)",
+    "difficulty": "VERY_DIFFICULT",
+    "season": "SUMMER",
+    "hikingAllowed": true,
+    "meetingPoint": "P13",
+    "meetingCoordinates": {
+      "latitude": 45.5434883,
+      "longitude": -75.9101706
+    }
+  },
+  {
+    "id": "lusk-cave",
+    "name": "Caverne Lusk",
+    "difficulty": "VERY_DIFFICULT",
+    "season": "SUMMER",
+    "hikingAllowed": true,
+    "meetingPoint": "Stationnement de la plage Parent",
+    "meetingCoordinates": {
+      "latitude": 45.6053837,
+      "longitude": -76.0097891
+    }
+  },
+  {
+    "id": "capital-winter",
+    "name": "Sentier de la capitale",
+    "difficulty": "EASY",
+    "season": "WINTER",
+    "hikingAllowed": true,
+    "meetingPoint": "P3",
+    "meetingCoordinates": {
+      "latitude": 45.4405657,
+      "longitude": -75.7615835
+    }
+  }
+]

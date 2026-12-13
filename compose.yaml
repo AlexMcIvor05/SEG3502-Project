@@ -1,0 +1,22 @@
+services:
+  app:
+    build: .
+    ports: ["127.0.0.1:8080:8080"]
+    environment:
+      DB_PATH: /data/cairn.db
+      SMTP_HOST: mail
+      TRAILS_FILE: ${TRAILS_FILE:-/catalog/trails.json}
+      WEATHER_URL: ${WEATHER_URL:-https://api.open-meteo.com/v1/forecast}
+    volumes: ["data:/data", "./catalog:/catalog:ro"]
+    depends_on: [mail]
+  tests:
+    profiles: [test]
+    build:
+      context: .
+      target: build
+    command: ["gradle", "test", "--no-daemon"]
+  mail:
+    image: axllent/mailpit:v1.20
+    ports: ["127.0.0.1:8025:8025"]
+volumes:
+  data:
